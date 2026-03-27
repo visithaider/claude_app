@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv:*)",
+      "Bash(source .venv/Scripts/activate)",
+      "Bash(python main.py)",
+      "Bash(python -u main.py)",
+      "Bash(python -c \"from mcp.server.fastmcp import FastMCP; help\\(FastMCP.run\\)\")",
+      "Bash(python run_server.py)",
+      "Bash(findstr :8000)",
+      "Bash(findstr LISTENING)",
+      "Bash(python run_server_sse.py)",
+      "Bash(curl:*)",
+      "Bash(python -c \"from mcp.client import StdIOClient; help\\(StdIOClient\\)\")",
+      "Bash(python -m mcp.cli --help)",
+      "Bash(python -m mcp.cli run main.py)",
+      "Bash(taskkill:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}
